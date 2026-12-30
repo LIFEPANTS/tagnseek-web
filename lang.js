@@ -193,7 +193,9 @@ const siteTranslations = {
         "t_189": "Free-Tier Level Unlocks:",
         "t_190": "Reaching Level 2 permanently unlocks 3-Player Mode for free, and Level 4 unlocks Space Expedition as a bonus free arena—and when the Host has unlocked them, everyone in the room gets to enjoy them!",
         "t_191": "LANGUAGE & PRIVACY:",
-        "t_192": "Tag N Seek automatically matches your device language across 8 languages, and you can opt out of anonymous gameplay diagnostics anytime under Privacy & Data."
+        "t_192": "Tag N Seek automatically matches your device language across 8 languages, and you can opt out of anonymous gameplay diagnostics anytime under Privacy & Data.",
+        "t_193": "Watch the 1-minute Getting Started walkthrough",
+        "t_194": "Watch on YouTube →"
     },
     "no": {
         "Available Arenas": "Tilgjengelige Arenaer",
@@ -388,7 +390,9 @@ const siteTranslations = {
         "t_189": "Gratis Nivå-opplåsinger:",
         "t_190": "Nivå 2 låser opp 3-spiller-modus helt gratis for alltid, og Nivå 4 låser opp Space Expedition som bonusarena—og når Verten har låst dem opp, kan alle i rommet bruke dem!",
         "t_191": "SPRÅK & PERSONVERN:",
-        "t_192": "Tag N Seek følger automatisk enhetens språk på 8 språk, og du kan når som helst velge bort anonym spilldiagnostikk under Personvern og data."
+        "t_192": "Tag N Seek følger automatisk enhetens språk på 8 språk, og du kan når som helst velge bort anonym spilldiagnostikk under Personvern og data.",
+        "t_193": "Se 1-minutts gjennomgangen for å komme i gang",
+        "t_194": "Se på YouTube →"
     },
     "de": {
         "Available Arenas": "Verfügbare Arenen",
@@ -583,7 +587,9 @@ const siteTranslations = {
         "t_189": "Kostenlose Level-Freischaltungen:",
         "t_190": "Level 2 schaltet dauerhaft den 3-Spieler-Modus gratis frei, und Level 4 schaltet Space Expedition als Bonus-Arena frei—und wenn der Host sie freigeschaltet hat, profitieren alle im Raum davon!",
         "t_191": "SPRACHE & DATENSCHUTZ:",
-        "t_192": "Tag N Seek passt sich automatisch an deine Gerätesprache in 8 Sprachen an, und unter Datenschutz & Daten kannst du anonyme Spieldiagnosen jederzeit deaktivieren."
+        "t_192": "Tag N Seek passt sich automatisch an deine Gerätesprache in 8 Sprachen an, und unter Datenschutz & Daten kannst du anonyme Spieldiagnosen jederzeit deaktivieren.",
+        "t_193": "Sieh dir die 1-minütige Schnellstart-Anleitung an",
+        "t_194": "Auf YouTube ansehen →"
     },
     "fi": {
         "Available Arenas": "Saatavilla olevat areenat",
@@ -778,7 +784,9 @@ const siteTranslations = {
         "t_189": "Ilmaiset Tasoavaukset:",
         "t_190": "Taso 2 avaa pysyvästi 3 pelaajan tilan ilmaiseksi, ja Taso 4 avaa Space Expedition -bonusareenan—ja kun Isäntä on avannut ne, koko huone pääsee nauttimaan niistä!",
         "t_191": "KIELI & TIETOSUOJA:",
-        "t_192": "Tag N Seek mukautuu automaattisesti laitteesi kieleen 8 kielellä, ja voit milloin tahansa poistaa anonyymin pelidiagnostiikan käytöstä kohdasta Tietosuoja ja tiedot."
+        "t_192": "Tag N Seek mukautuu automaattisesti laitteesi kieleen 8 kielellä, ja voit milloin tahansa poistaa anonyymin pelidiagnostiikan käytöstä kohdasta Tietosuoja ja tiedot.",
+        "t_193": "Katso 1 minuutin aloitusopasvideo",
+        "t_194": "Katso YouTubessa →"
     },
     "sv": {
         "Available Arenas": "Tillgängliga Arenor",
@@ -973,7 +981,9 @@ const siteTranslations = {
         "t_189": "Gratis Nivåupplåsningar:",
         "t_190": "Nivå 2 låser permanent upp 3-spelarläget gratis, och Nivå 4 låser upp Space Expedition som gratis bonusarena—och när Värden låst upp dem får alla i rummet använda dem!",
         "t_191": "SPRÅK & INTEGRITET:",
-        "t_192": "Tag N Seek anpassar sig automatiskt efter enhetens språk på 8 språk, och du kan när som helst välja bort anonym speldiagnostik under Integritet & Data."
+        "t_192": "Tag N Seek anpassar sig automatiskt efter enhetens språk på 8 språk, och du kan när som helst välja bort anonym speldiagnostik under Integritet & Data.",
+        "t_193": "Se 1-minutsgenomgången för att komma igång",
+        "t_194": "Se på YouTube →"
     },
     "da": {
         "Available Arenas": "Tilgængelige Arenaer",
@@ -1168,7 +1178,9 @@ const siteTranslations = {
         "t_189": "Gratis Niveau-oplåsninger:",
         "t_190": "Niveau 2 låser permanent op for 3-spiller-tilstand gratis, og Niveau 4 låser op for Space Expedition som gratis bonusarena—og når Værten har låst dem op, kan alle i rummet spille med!",
         "t_191": "SPROG & PRIVATLIV:",
-        "t_192": "Tag N Seek følger automatisk enhedens sprog på 8 sprog, og du kan til enhver tid fravælge anonym spildiagnostik under Privatliv og data."
+        "t_192": "Tag N Seek følger automatisk enhedens sprog på 8 sprog, og du kan til enhver tid fravælge anonym spildiagnostik under Privatliv og data.",
+        "t_193": "Se 1-minuts gennemgangen for at komme i gang",
+        "t_194": "Se på YouTube →"
     },
     "it": {
         "Available Arenas": "Arene Disponibili",
@@ -1363,7 +1375,9 @@ const siteTranslations = {
         "t_189": "Sblocchi Gratuiti per Livello:",
         "t_190": "Il Livello 2 sblocca gratis e per sempre la modalità 3 Giocatori, e il Livello 4 sblocca Space Expedition come arena bonus gratuita—e quando l'Host li ha sbloccati, tutta la stanza può giocarci!",
         "t_191": "LINGUA & PRIVACY:",
-        "t_192": "Tag N Seek si adatta automaticamente alla lingua del dispositivo in 8 lingue, e puoi disattivare la diagnostica anonima in qualsiasi momento in Privacy e Dati."
+        "t_192": "Tag N Seek si adatta automaticamente alla lingua del dispositivo in 8 lingue, e puoi disattivare la diagnostica anonima in qualsiasi momento in Privacy e Dati.",
+        "t_193": "Guarda la guida rapida di 1 minuto",
+        "t_194": "Guarda su YouTube →"
     },
     "es": {
         "Available Arenas": "Arenas Disponibles",
@@ -1558,7 +1572,9 @@ const siteTranslations = {
         "t_189": "Desbloqueos Gratuitos por Nivel:",
         "t_190": "Al llegar al Nivel 2 desbloqueas permanentemente gratis el Modo 3 Jugadores, y en el Nivel 4 desbloqueas Space Expedition como arena gratuita adicional—¡y cuando el Anfitrión los tiene desbloqueados, toda la sala los disfruta!",
         "t_191": "IDIOMA Y PRIVACIDAD:",
-        "t_192": "Tag N Seek se adapta automáticamente al idioma de tu dispositivo en 8 idiomas, y puedes desactivar los diagnósticos anónimos en cualquier momento desde Privacidad y Datos."
+        "t_192": "Tag N Seek se adapta automáticamente al idioma de tu dispositivo en 8 idiomas, y puedes desactivar los diagnósticos anónimos en cualquier momento desde Privacidad y Datos.",
+        "t_193": "Mira la guía rápida de 1 minuto para empezar",
+        "t_194": "Ver en YouTube →"
     }
 };
 function getDeviceLang() {
